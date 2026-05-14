@@ -1,0 +1,26 @@
+project: mimo-multi-agent-content-pipeline
+version: 1
+agents:
+  orchestrator:
+    role: Decompose user goal, assign tasks, merge final output
+  research:
+    role: Extract program criteria and required proof
+  builder:
+    role: Generate repository files, docs, scripts, and config examples
+  evidence:
+    role: Create proof artifacts and screenshot checklist
+  reviewer:
+    role: Validate claims, remove secrets, improve clarity
+outputs:
+  - README.md
+  - PROOF.md
+  - docs/architecture.md
+  - docs/mimo-application-answer.md
+  - dashboard/status-report.md
+  - out/content_pack.md
+safety:
+  block_committing:
+    - private keys
+    - API tokens
+    - wallet seed phrases
+    - unblurred billing secrets

@@ -1,0 +1,8 @@
+__pycache__/
+.env
+*.key
+*.pem
+wallet*.json
+secrets/
+out/
+.DS_Store
